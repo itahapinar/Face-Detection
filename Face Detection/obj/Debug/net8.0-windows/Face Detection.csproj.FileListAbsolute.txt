@@ -1,0 +1,28 @@
+C:\Users\Taha\Desktop\Projects\Face Detection\Face Detection\bin\Debug\net8.0-windows\Face Detection.exe
+C:\Users\Taha\Desktop\Projects\Face Detection\Face Detection\bin\Debug\net8.0-windows\Face Detection.deps.json
+C:\Users\Taha\Desktop\Projects\Face Detection\Face Detection\bin\Debug\net8.0-windows\Face Detection.runtimeconfig.json
+C:\Users\Taha\Desktop\Projects\Face Detection\Face Detection\bin\Debug\net8.0-windows\Face Detection.dll
+C:\Users\Taha\Desktop\Projects\Face Detection\Face Detection\bin\Debug\net8.0-windows\Face Detection.pdb
+C:\Users\Taha\Desktop\Projects\Face Detection\Face Detection\obj\Debug\net8.0-windows\Face Detection.csproj.AssemblyReference.cache
+C:\Users\Taha\Desktop\Projects\Face Detection\Face Detection\obj\Debug\net8.0-windows\Face_Detection.Form1.resources
+C:\Users\Taha\Desktop\Projects\Face Detection\Face Detection\obj\Debug\net8.0-windows\Face Detection.csproj.GenerateResource.cache
+C:\Users\Taha\Desktop\Projects\Face Detection\Face Detection\obj\Debug\net8.0-windows\Face Detection.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Taha\Desktop\Projects\Face Detection\Face Detection\obj\Debug\net8.0-windows\Face Detection.AssemblyInfoInputs.cache
+C:\Users\Taha\Desktop\Projects\Face Detection\Face Detection\obj\Debug\net8.0-windows\Face Detection.AssemblyInfo.cs
+C:\Users\Taha\Desktop\Projects\Face Detection\Face Detection\obj\Debug\net8.0-windows\Face Detection.csproj.CoreCompileInputs.cache
+C:\Users\Taha\Desktop\Projects\Face Detection\Face Detection\obj\Debug\net8.0-windows\Face Det.9E613773.Up2Date
+C:\Users\Taha\Desktop\Projects\Face Detection\Face Detection\obj\Debug\net8.0-windows\Face Detection.dll
+C:\Users\Taha\Desktop\Projects\Face Detection\Face Detection\obj\Debug\net8.0-windows\refint\Face Detection.dll
+C:\Users\Taha\Desktop\Projects\Face Detection\Face Detection\obj\Debug\net8.0-windows\Face Detection.pdb
+C:\Users\Taha\Desktop\Projects\Face Detection\Face Detection\obj\Debug\net8.0-windows\Face Detection.genruntimeconfig.cache
+C:\Users\Taha\Desktop\Projects\Face Detection\Face Detection\obj\Debug\net8.0-windows\ref\Face Detection.dll
+C:\Users\Taha\Desktop\Projects\Face Detection\Face Detection\bin\Debug\net8.0-windows\Microsoft.Win32.SystemEvents.dll
+C:\Users\Taha\Desktop\Projects\Face Detection\Face Detection\bin\Debug\net8.0-windows\OpenCvSharp.dll
+C:\Users\Taha\Desktop\Projects\Face Detection\Face Detection\bin\Debug\net8.0-windows\OpenCvSharp.Extensions.dll
+C:\Users\Taha\Desktop\Projects\Face Detection\Face Detection\bin\Debug\net8.0-windows\System.Drawing.Common.dll
+C:\Users\Taha\Desktop\Projects\Face Detection\Face Detection\bin\Debug\net8.0-windows\System.Private.Windows.Core.dll
+C:\Users\Taha\Desktop\Projects\Face Detection\Face Detection\bin\Debug\net8.0-windows\System.Private.Windows.GdiPlus.dll
+C:\Users\Taha\Desktop\Projects\Face Detection\Face Detection\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Taha\Desktop\Projects\Face Detection\Face Detection\bin\Debug\net8.0-windows\OpenCvSharp.WpfExtensions.dll
+C:\Users\Taha\Desktop\Projects\Face Detection\Face Detection\bin\Debug\net8.0-windows\runtimes\win-x64\native\OpenCvSharpExtern.dll
+C:\Users\Taha\Desktop\Projects\Face Detection\Face Detection\bin\Debug\net8.0-windows\runtimes\win-x64\native\opencv_videoio_ffmpeg4130_64.dll
